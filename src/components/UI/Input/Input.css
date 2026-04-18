@@ -1,0 +1,32 @@
+.form-field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    width: 100%;
+  }
+  
+  .form-field__label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 5px;
+  }
+  
+  .form-field__input {
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.2s ease;
+  }
+
+  .form-field__input--invalid {
+    border-color: #ff4d4f;
+    background-color: #fff2f0;
+  }
+  
+  .form-field__error-message {
+    color: #ff4d4f;
+    font-size: 12px;
+    margin-top: 4px;
+    font-weight: 500;
+  }
